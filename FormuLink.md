@@ -1,4 +1,4 @@
-# 📘 Manual Executivo: FormFlow — Gestão de Formulários Digitais
+# 📘 Manual Executivo: FormuLink — Gestão de Formulários Digitais
 
 > **Empresa Fornecedora:** Luiz Biano (confirmar nome completo para publicação)  
 > **Categoria do Serviço:** Serviços Web e Forms  
@@ -8,7 +8,7 @@
 
 ## 1. O que é e para que serve?
 
-O **FormFlow** é uma solução para criar formulários digitais, coletar informações e organizar registros em um ambiente centralizado. Pode apoiar solicitações internas, cadastros, pesquisas e rotinas administrativas do laboratório.
+O **FormuLink** é uma solução para criar formulários digitais, coletar informações e organizar registros em um ambiente centralizado. Pode apoiar solicitações internas, cadastros, pesquisas e rotinas administrativas do laboratório.
 
 **Principais benefícios para a empresa:**
 

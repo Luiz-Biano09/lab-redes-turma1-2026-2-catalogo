@@ -1,0 +1,32 @@
+# Modelo de reconstrução da demonstração, NÃO é uma cópia da AWS.
+# Confirmar imagens, variáveis e compatibilidade antes de executar.
+services:
+  mongo:
+    image: ${MONGO_IMAGE:?Defina a imagem MongoDB confirmada na AWS}
+    restart: unless-stopped
+    volumes:
+      - mdb-data:/data/db
+    networks:
+      - backend
+  formio:
+    image: ${FORMIO_IMAGE:?Defina a imagem Form.io confirmada na AWS}
+    restart: unless-stopped
+    depends_on:
+      - mongo
+    environment:
+      MONGO: mongodb://mongo:27017/formio-ce
+      ROOT_EMAIL: ${ROOT_EMAIL:?Defina email inicial}
+      ROOT_PASSWORD: ${ROOT_PASSWORD:?Defina senha inicial}
+      JWT_SECRET: ${JWT_SECRET:?Defina segredo JWT}
+      DB_SECRET: ${DB_SECRET:?Defina segredo do banco}
+    ports:
+      - "127.0.0.1:3001:3001"
+    networks:
+      - frontend
+      - backend
+networks:
+  frontend:
+  backend:
+    internal: true
+volumes:
+  mdb-data:
