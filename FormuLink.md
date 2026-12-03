@@ -1,6 +1,6 @@
 # 📘 Manual Executivo: FormuLink — Gestão de Formulários Digitais
 
-> **Empresa Fornecedora:** Luiz Biano (confirmar nome completo para publicação)  
+> **Empresa Fornecedora:** FormuFlow 
 > **Categoria do Serviço:** Serviços Web e Forms  
 > **Modelo de Implantação:** Instalação local na infraestrutura do cliente, realizada pela equipe técnica
 
