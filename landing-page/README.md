@@ -8,6 +8,6 @@ Seguir as [instruções oficiais](https://github.com/DCOMP-UFS/lab-redes-turma2-
 
 - Demonstração AWS: preencher endereço e conta de demonstração exclusiva.
 - Manual técnico: [implantação Ubuntu](../iac/manual-implantacao.md).
-- Vídeo explicativo: **pendente de gravação e publicação**.
+- Vídeo explicativo: https://youtu.be/NZ5Peg6StXM.
 
 Roteiro sugerido: apresentar o problema, abrir o sistema, demonstrar preenchimento e consulta de formulário fictício, explicar a hospedagem local e indicar os documentos técnicos. Não mostrar senhas, chaves ou registros pessoais.
